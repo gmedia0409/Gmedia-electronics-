@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gmedia Electronics - IPTV Recharge</title>
+  <meta name="description" content="Gmedia Electronics - IPTV Box, Firestick & Smart TV recharge for premium 4K servers. Subscription plans in CAD." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    body {margin:0;font-family:'Inter',sans-serif;background:#0b1220;color:#fff;}
+    header {background:url('https://www.stream4k.tv/wp-content/uploads/2022/10/tv-bg.jpg') center/cover no-repeat;
+            padding:100px 20px;text-align:center;}
+    header h1 {font-size:46px;font-weight:800;margin:0;}
+    header p {font-size:18px;margin:15px 0;}
+    .btn {display:inline-block;padding:14px 24px;margin:10px;background:#caa65a;color:#0b1220;
+          border-radius:8px;font-weight:700;text-decoration:none;}
+    section {padding:60px 20px;text-align:center;}
+    h2 {font-size:32px;margin-bottom:20px;}
+    .plans {display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;max-width:1100px;margin:0 auto;}
+    .card {background:#14213d;padding:20px;border-radius:12px;box-shadow:0 4px 12px rgba(0,0,0,.3);}
+    .card h3 {margin:0;font-size:22px;}
+    .price {font-size:28px;font-weight:800;margin:10px 0;}
+    .card button {padding:10px 18px;border:none;border-radius:8px;background:#caa65a;color:#0b1220;font-weight:700;cursor:pointer;}
+    footer {padding:30px 20px;background:#000;text-align:center;font-size:14px;color:#aaa;}
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Gmedia Electronics</h1>
+  <p>IPTV Box, Firestick & Smart TV Recharge for Premium 4K Servers</p>
+  <a class="btn" href="https://wa.me/17786511318?text=Hi%20I%20want%20to%20recharge%20IPTV">Recharge Now</a>
+</header>
+
+<section id="plans">
+  <h2>Our Subscription Plans (CAD)</h2>
+  <div class="plans">
+    <div class="card">
+      <h3>3 Months</h3>
+      <div class="price">$30</div>
+      <p>4K Server</p>
+      <button onclick="window.open('https://wa.me/17786511318?text=Recharge%203%20Months')">Select Plan</button>
+    </div>
+    <div class="card">
+      <h3>6 Months</h3>
+      <div class="price">$50</div>
+      <p>4K Server</p>
+      <button onclick="window.open('https://wa.me/17786511318?text=Recharge%206%20Months')">Select Plan</button>
+    </div>
+    <div class="card">
+      <h3>1 Year</h3>
+      <div class="price">$70</div>
+      <p>4K Server</p>
+      <button onclick="window.open('https://wa.me/17786511318?text=Recharge%201%20Year')">Select Plan</button>
+    </div>
+    <div class="card">
+      <h3>13 Months (New Offer)</h3>
+      <div class="price">$90</div>
+      <p>Premium 4K Server</p>
+      <button onclick="window.open('https://wa.me/17786511318?text=Recharge%2013%20Months')">Select Plan</button>
+    </div>
+    <div class="card">
+      <h3>14 Months</h3>
+      <div class="price">$100</div>
+      <p>4K Server</p>
+      <button onclick="window.open('https://wa.me/17786511318?text=Recharge%2014%20Months')">Select Plan</button>
+    </div>
+    <div class="card">
+      <h3>2 Years</h3>
+      <div class="price">$160</div>
+      <p>4K Server</p>
+      <button onclick="window.open('https://wa.me/17786511318?text=Recharge%202%20Years')">Select Plan</button>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2025 Gmedia Electronics — Contact: +1 778-651-1318
+</footer>
+
+</body>
+</html>
